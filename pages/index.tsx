@@ -379,7 +379,7 @@ function SkillList({ title, items }: { title: string; items: string[] }) {
 function ContactSection() {
   return (
     <section className="container">
-      <Card className="grid gap-6 md:grid-cols-[1.1fr,0.9fr]">
+      <Card className="grid gap-6 grid-cols-1 lg:grid-cols-[1.1fr,0.9fr]">
         <div className="space-y-4">
           <SectionHeading
             eyebrow="Contact"
@@ -401,43 +401,44 @@ function ContactSection() {
         </div>
         <div className="rounded-3xl border border-border/60 bg-secondary/40 p-6">
           <ul className="space-y-4 text-sm text-white/80">
-          {contactItems.map(({ label, value, icon: Icon, href }) => (
-    // Check if an href exists, use <a> tag, otherwise use <li>
-    <li key={label} className="flex items-center gap-3">
-      {/* If href exists, wrap content in <a> tag for clickable link */}
-      {href ? (
-        <a 
-          href={href} 
-          target="_blank" 
-          rel="noopener noreferrer" 
-          className="flex items-center gap-3 group transition-opacity hover:opacity-80"
-        >
-          <div className="flex h-10 w-10 items-center justify-center rounded-full bg-secondary/80">
-            <Icon className="h-5 w-5 text-primary" />
-          </div>
-          <div>
-            <p className="text-xs uppercase tracking-[0.3em] text-muted-foreground">
-              {label}
-            </p>
-            <p className="text-base text-white/90">{value}</p>
-          </div>
-        </a>
-      ) : (
-        // Standard non-link list item
-        <div className="flex items-center gap-3">
-          <div className="flex h-10 w-10 items-center justify-center rounded-full bg-secondary/80">
-            <Icon className="h-5 w-5 text-primary" />
-          </div>
-          <div>
-            <p className="text-xs uppercase tracking-[0.3em] text-muted-foreground">
-              {label}
-            </p>
-            <p className="text-base text-white/90">{value}</p>
-          </div>
-        </div>
-      )}
-    </li>
-  ))}
+            {contactItems.map(({ label, value, icon: Icon, href }) => (
+              <li key={label} className="flex w-full">
+                {href ? (
+                  <a
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex w-full items-center gap-3 rounded-2xl p-2 transition-opacity hover:opacity-80"
+                  >
+                    <div className="flex h-10 w-10 items-center justify-center rounded-full bg-secondary/80">
+                      <Icon className="h-5 w-5 text-primary" />
+                    </div>
+                    <div className="min-w-0">
+                      <p className="text-xs uppercase tracking-[0.3em] text-muted-foreground">
+                        {label}
+                      </p>
+                      <p className="text-base text-white/90 break-words">
+                        {value}
+                      </p>
+                    </div>
+                  </a>
+                ) : (
+                  <div className="flex w-full items-center gap-3 rounded-2xl p-2">
+                    <div className="flex h-10 w-10 items-center justify-center rounded-full bg-secondary/80">
+                      <Icon className="h-5 w-5 text-primary" />
+                    </div>
+                    <div className="min-w-0">
+                      <p className="text-xs uppercase tracking-[0.3em] text-muted-foreground">
+                        {label}
+                      </p>
+                      <p className="text-base text-white/90 break-words">
+                        {value}
+                      </p>
+                    </div>
+                  </div>
+                )}
+              </li>
+            ))}
           </ul>
         </div>
       </Card>
