@@ -1,0 +1,185 @@
+export type Project = {
+  name: string;
+  description: string;
+  period: string;
+  stack: string[];
+  category: "web" | "mobile" | "automation";
+  highlight: string;
+  linkLabel?: string;
+  href?: string;
+  icon: string;
+};
+
+export type Experience = {
+  company: string;
+  role: string;
+  period: string;
+  location: string;
+  bullets: string[];
+};
+
+export const profile = {
+  name: "Shaikh Saqlain Ahmad",
+  title: "Full-Stack & Cross-Platform Developer",
+  location: "Karachi, Pakistan",
+  email: "saqlainahmed292@gmail.com",
+  phone: "+92 335 120 3179",
+  linkedin: "https://www.linkedin.com/in/saqlain-ahmad-864939241",
+  github: "https://github.com/Shaikh-Saqlain-Ahmad",
+  summary:
+    "I build reliable digital products for agencies and growth-focused businesses, combining modern web stacks with thoughtful UX. My background spans ERP portals, cross-platform apps, and automation workflows that let teams move faster with confidence.",
+  availability: "Open for opportunities",
+  heroHighlights: [
+    "5+ production apps delivered across React, Next.js, Flutter, and WordPress.",
+    "Hands-on with REST APIs, Firebase, and cross-team delivery within tight timelines.",
+    "Comfortable owning end-to-end cycles: discovery, prototyping, build, launch, and iteration.",
+  ],
+  techStack: [
+    "React",
+    "Next.js",
+    "TypeScript",
+    "Tailwind CSS",
+    "Node.js",
+    "FastAPI",
+    "PHP",
+    "Firebase",
+    "Flutter",
+    "WordPress",
+  ],
+  projects: [
+    {
+      name: "AgencySoul ERP",
+      description:
+        "A lightweight ERP tailored for boutique e-commerce agencies, filling the usability gap between spreadsheets and bloated enterprise suites.",
+      period: "Sept 2024 – June 2025",
+      stack: ["React", "PHP", "Python", "Blade", "FastAPI"],
+      category: "web",
+      highlight:
+        "Consolidated inventory, client briefs, invoicing, and analytics into a single pane of glass.",
+      linkLabel: "Project Link (soon)",
+      href: "",
+      icon:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-line.svg",
+    },
+    {
+      name: "HandyHub",
+      description:
+        "A cross-platform marketplace that pairs users with verified plumbers, electricians, and cleaners in real time.",
+      period: "Jan 2024 – Aug 2024",
+      stack: ["Flutter", "Dart", "PHP"],
+      category: "mobile",
+      highlight:
+        "Introduced live booking workflows with instant status sync between clients and providers.",
+      icon:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg",
+    },
+    {
+      name: "Revy-o Fitness Network",
+      description:
+        "Wellness platform that lets individuals request customized coaching engagements and track submissions.",
+      period: "Feb 2025 – Jul 2025",
+      stack: ["Next.js", "TypeScript", "Tailwind CSS"],
+      category: "web",
+      highlight:
+        "Crafted modular dashboards and proposal forms with multi-step validation to keep onboarding under 2 minutes.",
+      linkLabel: "Case Study (soon)",
+      href: "",
+      icon:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-line.svg",
+    },
+    {
+      name: "Photoshop Automation",
+      description:
+        "Python + Photoshop automation toolkit for personalized graphic templates and copy-safe overlays.",
+      period: "2023",
+      stack: ["Python", "Photoshop API"],
+      category: "automation",
+      highlight:
+        "Reduced creative ops turnaround from hours to minutes via repeatable presets.",
+      icon:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
+    },
+    {
+      name: "Harmain Textile Site",
+      description:
+        "Corporate WordPress storefront with custom quote requests, product gallery, and multi-lingual content.",
+      period: "2025",
+      stack: ["WordPress", "PHP", "SCSS"],
+      category: "web",
+      highlight:
+        "Boosted lead submissions by 38% with clear flows for bulk textile buyers.",
+      icon:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg",
+    },
+    {
+      name: "FashionTime Social",
+      description:
+        "A social-first Flutter app for stylists to share ideas, run stories, and promote trending looks.",
+      period: "2023",
+      stack: ["Flutter", "Dart", "Firebase", "Python"],
+      category: "mobile",
+      highlight:
+        "Built nomination system that surfaces top-liked posts while keeping moderation simple.",
+      icon:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg",
+    },
+  ] as Project[],
+  education: [
+    {
+      institution: "NED University of Engineering & Technology",
+      credential: "B.E. Software Engineering",
+      period: "Nov 2021 – June 2025",
+      location: "Karachi, Pakistan",
+    },
+    {
+      institution: "Adamjee Government Science College",
+      credential: "Higher Secondary Certificate – Pre-Engineering",
+      period: "Sept 2019 – Nov 2021",
+      location: "Karachi, Pakistan",
+    },
+  ],
+  experiences: [
+    {
+      company: "3Const Pvt. Ltd",
+      role: "Junior Developer",
+      period: "Sept 2023 – Sept 2024",
+      location: "Karachi, Pakistan",
+      bullets: [
+        "Delivered three production-grade mobile applications across Flutter + Firebase stacks.",
+        "Built React dashboards with reusable widgets to support internal analytics teams.",
+        "Championed API integration efforts, ensuring consistent data flow between services.",
+        "Owned documentation and testing packs for features, change logs, and demos.",
+      ],
+    },
+    {
+      company: "Freelancer (Fiverr)",
+      role: "WordPress & Frontend Developer",
+      period: "2021 – Present",
+      location: "Remote",
+      bullets: [
+        "Consulted directly with founders to translate service offerings into crisp landing pages.",
+        "Developed custom WordPress themes aligned with brand systems and SEO baselines.",
+        "Managed deployments, hosting configuration, and migration without downtime.",
+      ],
+    },
+  ] as Experience[],
+  skills: {
+    technical: [
+      "React / Next.js",
+      "Flutter / Dart",
+      "FastAPI & REST",
+      "Firebase & Supabase",
+      "WordPress & PHP",
+      "Automation scripting",
+    ],
+    soft: [
+      "Teamwork",
+      "Critical thinking",
+      "Stress management",
+      "Strong communication",
+      "Adaptability",
+    ],
+    languages: ["English", "Urdu", "German (A2)"],
+  },
+};
+
