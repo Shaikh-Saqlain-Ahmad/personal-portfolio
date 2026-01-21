@@ -18,6 +18,13 @@ export type Experience = {
   bullets: string[];
 };
 
+export type Testimonial = {
+  client: string;
+  project: string;
+  quote: string;
+  role: string;
+};
+
 export const profile = {
   name: "Shaikh Saqlain Ahmad",
   title: "Full-Stack & Cross-Platform Developer",
@@ -163,6 +170,29 @@ export const profile = {
       ],
     },
   ] as Experience[],
+  testimonials: [
+    {
+      client: "Sarah Malik",
+      project: "AgencySoul ERP",
+      role: "Operations Lead, Boutique Agency",
+      quote:
+        "Saqlain translated our manual spreadsheets into a single dashboard that actually fits how we work. The rollout was seamless and our team adopted it in a week.",
+    },
+    {
+      client: "Moiz Rehman",
+      project: "HandyHub",
+      role: "Product Manager, 3Const Pvt. Ltd",
+      quote:
+        "He delivered a reliable Flutter build with realtime booking flows and handled all Firebase integration details so we could focus on user acquisition.",
+    },
+    {
+      client: "Aneesa Khan",
+      project: "Harmain Textile",
+      role: "Founder, Harmain Textiles",
+      quote:
+        "Our new site feels premium and brings in qualified leads. Saqlain took care of deployment, content migration, and trained our team in one go.",
+    },
+  ] as Testimonial[],
   skills: {
     technical: [
       "React / Next.js",

@@ -51,7 +51,7 @@ const contactItems = [
 ];
 
 const gradientBackground =
-  "bg-[radial-gradient(circle_at_top,rgba(37,99,235,0.35),rgba(15,23,42,0.9))]";
+  "bg-[radial-gradient(circle_at_top,rgba(120,38,255,0.35),rgba(18,6,28,0.95))]";
 
 export default function HomePage() {
   return (
@@ -70,6 +70,7 @@ export default function HomePage() {
           <HeroSection />
           <TechStackSection />
           <ProjectsSection />
+          <TestimonialsSection />
           <ExperienceSection />
           <EducationSkillsSection />
           <ContactSection />
@@ -142,7 +143,7 @@ function HeroSection() {
             </Button>
           </div>
         </div>
-        <div className="absolute inset-0 bg-gradient-to-br from-blue-500/10 via-transparent to-blue-300/5 blur-2xl" />
+        <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 via-transparent to-fuchsia-400/5 blur-2xl" />
       </Card>
       <div className="flex flex-col gap-6">
         <Card className="flex h-full flex-col justify-between">
@@ -277,6 +278,38 @@ function ProjectsSection() {
                   project.linkLabel ?? "Link coming soon"
                 )}
               </Button>
+            </div>
+          </Card>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function TestimonialsSection() {
+  return (
+    <section className="container space-y-10">
+      <SectionHeading
+        eyebrow="Testimonials"
+        title="Clients who trusted the delivery process."
+        description="Short notes from founders and product teams across SaaS, service, and eCommerce projects."
+      />
+      <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+        {profile.testimonials.map((testimonial) => (
+          <Card key={`${testimonial.client}-${testimonial.project}`} className="flex h-full flex-col justify-between">
+            <p className="text-lg leading-relaxed text-white/90">
+              “{testimonial.quote}”
+            </p>
+            <div className="mt-4 space-y-2 border-t border-border/40 pt-4">
+              <div className="flex items-center gap-2">
+                <p className="text-base font-semibold text-white">
+                  {testimonial.client}
+                </p>
+                <Badge variant="outline">{testimonial.project}</Badge>
+              </div>
+              <p className="text-sm text-muted-foreground">
+                {testimonial.role}
+              </p>
             </div>
           </Card>
         ))}

@@ -3,20 +3,20 @@
 @tailwind utilities;
 
 :root {
-  --background: 222 47% 5%;
+  --background: 261 52% 6%;
   --foreground: 0 0% 100%;
-  --muted: 219 14% 20%;
-  --muted-foreground: 215 14% 70%;
-  --card: 222 47% 7%;
+  --muted: 266 24% 18%;
+  --muted-foreground: 267 22% 72%;
+  --card: 262 42% 8%;
   --card-foreground: 0 0% 100%;
-  --accent: 210 100% 50%;
+  --accent: 286 75% 60%;
   --accent-foreground: 0 0% 100%;
-  --border: 223 16% 18%;
-  --input: 220 13% 18%;
-  --ring: 210 100% 60%;
-  --primary: 210 100% 52%;
+  --border: 265 30% 20%;
+  --input: 265 28% 20%;
+  --ring: 280 90% 65%;
+  --primary: 285 78% 58%;
   --primary-foreground: 0 0% 100%;
-  --secondary: 222 14% 15%;
+  --secondary: 258 34% 12%;
   --secondary-foreground: 0 0% 100%;
 }
 
@@ -30,7 +30,7 @@ body {
 }
 
 ::selection {
-  background: hsla(210, 100%, 50%, 0.5);
+  background: hsla(285, 85%, 60%, 0.45);
 }
 
 .gradient-border {
@@ -41,9 +41,9 @@ body {
     ),
     linear-gradient(
       120deg,
-      hsla(210, 100%, 65%, 0.8),
-      hsla(222, 14%, 20%, 0.6),
-      hsla(210, 100%, 65%, 0.8)
+      hsla(285, 85%, 70%, 0.8),
+      hsla(260, 40%, 20%, 0.6),
+      hsla(285, 85%, 70%, 0.8)
     );
   background-origin: border-box;
   background-clip: padding-box, border-box;
