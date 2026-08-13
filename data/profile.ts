@@ -27,18 +27,18 @@ export type Testimonial = {
 
 export const profile = {
   name: "Shaikh Saqlain Ahmad",
-  title: "Full-Stack & Cross-Platform Developer",
-  location: "Karachi, Pakistan",
+  title: "Full-Stack & AI Automation Developer",
+  location: "Dortmund, Germany",
   email: "saqlainahmed292@gmail.com",
-  phone: "+92 335 120 3179",
+  phone: "+49 15567 435320",
   linkedin: "https://www.linkedin.com/in/saqlain-ahmad-864939241",
   github: "https://github.com/Shaikh-Saqlain-Ahmad",
   summary:
-    "I build reliable digital products for agencies and growth-focused businesses, combining modern web stacks with thoughtful UX. My background spans ERP portals, cross-platform apps, and automation workflows that let teams move faster with confidence.",
+    "I build reliable digital products and AI-powered automations for agencies and growth-focused businesses, combining modern web stacks with thoughtful UX. My background spans ERP portals, cross-platform apps, and automation workflows that let teams move faster with confidence.",
   availability: "Open for opportunities",
   heroHighlights: [
-    "5+ production apps delivered across React, Next.js, Flutter, and WordPress.",
-    "Hands-on with REST APIs, Firebase, and cross-team delivery within tight timelines.",
+    "7+ production projects delivered across React, Next.js, Flutter, and WordPress.",
+    "Building AI-driven automations with n8n, LLM APIs, and no-code/low-code workflows.",
     "Comfortable owning end-to-end cycles: discovery, prototyping, build, launch, and iteration.",
   ],
   techStack: [
@@ -47,13 +47,42 @@ export const profile = {
     "TypeScript",
     "Tailwind CSS",
     "Node.js",
+    "n8n",
+    "AI Automation",
     "FastAPI",
     "PHP",
-    "Firebase",
-    "Flutter",
+    "Mobile Development",
     "WordPress",
   ],
   projects: [
+    {
+      name: "Excellence Engineering",
+      description:
+        "A polished corporate WordPress website for an engineering services firm, with service pages, project showcase, and a clear enquiry funnel.",
+      period: "2026",
+      stack: ["WordPress", "PHP", "Elementor"],
+      category: "web",
+      highlight:
+        "Delivered a fast, responsive site that presents technical services with a trustworthy, professional feel.",
+      linkLabel: "View project",
+      href: "",
+      icon:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg",
+    },
+    {
+      name: "Mehran Packages",
+      description:
+        "A clean WordPress storefront for a packaging manufacturer, featuring a product catalogue, quote requests, and brand-forward visuals.",
+      period: "2026",
+      stack: ["WordPress", "PHP", "Elementor"],
+      category: "web",
+      highlight:
+        "Built an easy-to-manage catalogue and enquiry flow that helps the team convert bulk buyers.",
+      linkLabel: "View project",
+      href: "",
+      icon:
+        "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg",
+    },
     {
       name: "AgencySoul ERP",
       description:
@@ -133,15 +162,15 @@ export const profile = {
   ] as Project[],
   education: [
     {
+      institution: "TU Dortmund University",
+      credential: "M.Sc. Data Science",
+      period: "Oct 2025 – Present",
+      location: "Dortmund, Germany",
+    },
+    {
       institution: "NED University of Engineering & Technology",
       credential: "B.E. Software Engineering",
       period: "Nov 2021 – June 2025",
-      location: "Karachi, Pakistan",
-    },
-    {
-      institution: "Adamjee Government Science College",
-      credential: "Higher Secondary Certificate – Pre-Engineering",
-      period: "Sept 2019 – Nov 2021",
       location: "Karachi, Pakistan",
     },
   ],
@@ -196,11 +225,13 @@ export const profile = {
   skills: {
     technical: [
       "React / Next.js",
+      "AI Automation",
+      "n8n Workflows",
+      "LLM & API Integration",
       "Flutter / Dart",
       "FastAPI & REST",
       "Firebase & Supabase",
       "WordPress & PHP",
-      "Automation scripting",
     ],
     soft: [
       "Teamwork",
@@ -209,7 +240,6 @@ export const profile = {
       "Strong communication",
       "Adaptability",
     ],
-    languages: ["English", "Urdu", "German (A2)"],
+    languages: ["English", "German (B1)"],
   },
 };
-

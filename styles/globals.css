@@ -3,21 +3,21 @@
 @tailwind utilities;
 
 :root {
-  --background: 261 52% 6%;
-  --foreground: 0 0% 100%;
-  --muted: 266 24% 18%;
-  --muted-foreground: 267 22% 72%;
-  --card: 262 42% 8%;
-  --card-foreground: 0 0% 100%;
-  --accent: 286 75% 60%;
+  --background: 250 40% 99%;
+  --foreground: 262 30% 12%;
+  --muted: 255 30% 96%;
+  --muted-foreground: 258 12% 46%;
+  --card: 0 0% 100%;
+  --card-foreground: 262 30% 12%;
+  --accent: 268 60% 58%;
   --accent-foreground: 0 0% 100%;
-  --border: 265 30% 20%;
-  --input: 265 28% 20%;
-  --ring: 280 90% 65%;
-  --primary: 285 78% 58%;
+  --border: 258 30% 90%;
+  --input: 258 30% 90%;
+  --ring: 268 70% 62%;
+  --primary: 268 62% 58%;
   --primary-foreground: 0 0% 100%;
-  --secondary: 258 34% 12%;
-  --secondary-foreground: 0 0% 100%;
+  --secondary: 255 40% 96%;
+  --secondary-foreground: 262 30% 12%;
 }
 
 body {
@@ -30,22 +30,22 @@ body {
 }
 
 ::selection {
-  background: hsla(285, 85%, 60%, 0.45);
+  background: hsla(268, 62%, 62%, 0.25);
 }
 
 .gradient-border {
   border: 1px solid transparent;
-  background-image: linear-gradient(
-      hsl(var(--background)),
-      hsl(var(--background))
-    ),
+  background-image: linear-gradient(hsl(var(--card)), hsl(var(--card))),
     linear-gradient(
       120deg,
-      hsla(285, 85%, 70%, 0.8),
-      hsla(260, 40%, 20%, 0.6),
-      hsla(285, 85%, 70%, 0.8)
+      hsla(268, 70%, 66%, 0.55),
+      hsla(288, 70%, 72%, 0.35),
+      hsla(268, 70%, 66%, 0.55)
     );
   background-origin: border-box;
   background-clip: padding-box, border-box;
 }
 
+.soft-shadow {
+  box-shadow: 0 10px 40px -12px hsla(268, 45%, 45%, 0.18);
+}

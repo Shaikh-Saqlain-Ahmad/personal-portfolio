@@ -50,7 +50,7 @@ const config: Config = {
       },
       backgroundImage: {
         "grid-pattern":
-          "linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px), linear-gradient(0deg, rgba(255,255,255,0.05) 1px, transparent 1px)",
+          "linear-gradient(90deg, rgba(124,58,205,0.06) 1px, transparent 1px), linear-gradient(0deg, rgba(124,58,205,0.06) 1px, transparent 1px)",
       },
     },
   },
@@ -58,5 +58,3 @@ const config: Config = {
 };
 
 export default config;
-
-

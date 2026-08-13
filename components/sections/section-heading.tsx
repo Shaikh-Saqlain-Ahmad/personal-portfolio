@@ -22,7 +22,7 @@ export function SectionHeading({
         <Separator className="max-w-[40px] flex-1 bg-primary/40" />
       </div>
       <div>
-        <h2 className="text-3xl font-semibold text-white md:text-4xl">
+        <h2 className="text-3xl font-semibold text-foreground md:text-4xl">
           {title}
         </h2>
         {description && (
